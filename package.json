@@ -19,5 +19,12 @@
       "src/**/*.js",
       "!src/**/*.test.js"
     ]
-  }
+  },
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
 }
